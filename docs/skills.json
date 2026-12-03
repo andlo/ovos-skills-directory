@@ -1,31 +1,5 @@
 [
   {
-    "skill_id": "ovos-skill-calculator.andlo",
-    "name": "Calculator",
-    "description": "A basic calculator - add, subtract, multiply, divide, percentages, squares, square roots. Fully offline.",
-    "examples": [
-      "what is 15 times 23",
-      "what is the square root of 144",
-      "what is 20 percent of 150"
-    ],
-    "tags": [
-      "calculator",
-      "math",
-      "arithmetic",
-      "utility"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-calculator/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-calculator",
-    "package_name": "ovos-skill-calculator",
-    "pypi_version": "0.0.5",
-    "license": "Apache-2.0",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
     "skill_id": "ovos-common-reading-pipeline-plugin.andlo",
     "name": "Common Reading Pipeline",
     "description": "A generic reading pipeline: recognizes requests to read stories, articles, reports, horoscopes and more aloud, and routes them to whichever installed provider skill can supply that content. Not tied to any single content type or source.",
@@ -87,123 +61,6 @@
     "requires_api_key": false
   },
   {
-    "skill_id": "ovos-skill-geography.andlo",
-    "name": "Geography",
-    "description": "Geography facts - capitals, continents, borders, area, currency, and language for 194 UN member states. Fully offline.",
-    "examples": [
-      "what is the capital of France",
-      "what continent is Kenya in",
-      "what countries border Germany",
-      "how big is Brazil",
-      "what currency does Japan use",
-      "what language do they speak in Egypt",
-      "tell me about Afghanistan"
-    ],
-    "tags": [
-      "geography",
-      "reference",
-      "capitals",
-      "countries",
-      "information"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-geography",
-    "package_name": "ovos-skill-geography",
-    "pypi_version": "0.0.7",
-    "license": "Apache-2.0",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
-    "skill_id": "ovos-skill-geography-practice.andlo",
-    "name": "Geography Practice",
-    "description": "Geography practice - quizzes and teach-then-practice for capitals, continents, and country borders across 194 UN member states. Fully offline.",
-    "examples": [
-      "quiz me on capitals",
-      "quiz me on continents",
-      "quiz me on country borders",
-      "teach me about Europe",
-      "quiz me on what you taught me"
-    ],
-    "tags": [
-      "geography",
-      "education",
-      "capitals",
-      "quiz",
-      "kids"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography-practice/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-geography-practice",
-    "package_name": "ovos-skill-geography-practice",
-    "pypi_version": "0.0.6",
-    "license": "GPL-3.0-or-later",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
-    "skill_id": "ovos-skill-geometry.andlo",
-    "name": "Geometry",
-    "description": "Geometry knowledge - shape and term definitions, formulas, and applied calculations for rectangles, squares, triangles, circles, and the Pythagorean theorem. Fully offline.",
-    "examples": [
-      "what is a rhombus",
-      "what is the formula for the area of a circle",
-      "what is the area of a rectangle with length 5 and width 3",
-      "what is the hypotenuse of a right triangle with legs 3 and 4",
-      "what is pythagoras' theorem"
-    ],
-    "tags": [
-      "geometry",
-      "reference",
-      "math",
-      "shapes",
-      "information"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-geometry",
-    "package_name": "ovos-skill-geometry",
-    "pypi_version": "0.0.6",
-    "license": "Apache-2.0",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
-    "skill_id": "ovos-skill-geometry-practice.andlo",
-    "name": "Geometry Practice",
-    "description": "Geometry practice - quizzes and teach-then-practice for glossary terms, formulas, and Pythagoras' theorem. Fully offline.",
-    "examples": [
-      "quiz me on geometry terms",
-      "quiz me on area and perimeter",
-      "quiz me on pythagoras",
-      "teach me about terms",
-      "quiz me on what you taught me"
-    ],
-    "tags": [
-      "geometry",
-      "education",
-      "math",
-      "quiz"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry-practice/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-geometry-practice",
-    "package_name": "ovos-skill-geometry-practice",
-    "pypi_version": "0.0.4",
-    "license": "GPL-3.0-or-later",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
     "skill_id": "ovos-skill-holidays.andlo",
     "name": "Holidays",
     "description": "Public holidays, Easter, and calendar-date math. Fully offline, computed live via the holidays library.",
@@ -224,39 +81,6 @@
     "source": "https://github.com/andlo/ovos-skill-holidays",
     "package_name": "ovos-skill-holidays",
     "pypi_version": "0.0.3",
-    "license": "GPL-3.0-or-later",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
-    "skill_id": "ovos-skill-math-practice.andlo",
-    "name": "Math Practice",
-    "description": "Math practice for kids - counting, times table recitation, and interactive quizzes across addition, subtraction, multiplication, division, and percentages. Fully offline.",
-    "examples": [
-      "count to ten",
-      "say the 5 times table",
-      "quiz me on the 3 times table",
-      "quiz me on percentages",
-      "quiz me on hard addition",
-      "quiz me on mixed operators",
-      "quiz me on estimation",
-      "quiz me on decimal addition",
-      "give me a full math quiz"
-    ],
-    "tags": [
-      "math",
-      "education",
-      "times tables",
-      "quiz",
-      "kids"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-math-practice/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-math-practice",
-    "package_name": "ovos-skill-math-practice",
-    "pypi_version": "0.0.9",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
     "in_ovos_store": false,
@@ -444,33 +268,6 @@
     "package_name": "ovos-skill-tuning-fork",
     "pypi_version": "0.0.4",
     "license": "GPL-3.0-or-later",
-    "author": "andlo",
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false
-  },
-  {
-    "skill_id": "ovos-skill-convert.andlo",
-    "name": "Unit Converter",
-    "description": "Local, offline unit conversion - no cloud dependency, no API key. Covers length, mass, temperature, time, speed, area, volume, angle, density, pressure, force, energy, power, torque, acceleration, concentration, computer, and flow.",
-    "examples": [
-      "convert 10 centimeters to inches",
-      "how many feet is 2 meters",
-      "convert 100 celsius to fahrenheit",
-      "how many pounds is 5 kilograms"
-    ],
-    "tags": [
-      "utility",
-      "converter",
-      "units",
-      "measurement"
-    ],
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-convert/main/icon.png",
-    "source": "https://github.com/andlo/ovos-skill-convert",
-    "package_name": "ovos-skill-convert",
-    "pypi_version": "0.0.11",
-    "license": "Apache-2.0",
     "author": "andlo",
     "in_ovos_store": false,
     "pipeline": null,
