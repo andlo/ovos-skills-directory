@@ -24,7 +24,7 @@
     "icon": "https://raw.githubusercontent.com/andlo/ovos-common-reading-pipeline-plugin/main/book-512.png",
     "source": "https://github.com/andlo/ovos-common-reading-pipeline-plugin",
     "package_name": "ovos-common-reading-pipeline-plugin",
-    "pypi_version": "0.3.2",
+    "pypi_version": "0.3.3",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
     "in_ovos_store": false,
@@ -52,7 +52,7 @@
     "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-fart/main/icon.png",
     "source": "https://github.com/andlo/ovos-skill-fart",
     "package_name": "ovos-skill-fart",
-    "pypi_version": "1.0.1",
+    "pypi_version": "1.1.0",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
     "in_ovos_store": false,
@@ -109,7 +109,7 @@
     "pypi_version": "0.0.5",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
-    "in_ovos_store": false,
+    "in_ovos_store": true,
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false
@@ -161,7 +161,7 @@
     "pypi_version": "0.0.4",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
-    "in_ovos_store": false,
+    "in_ovos_store": true,
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false
@@ -188,7 +188,7 @@
     "pypi_version": "0.0.3",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
-    "in_ovos_store": false,
+    "in_ovos_store": true,
     "pipeline": null,
     "connectivity": "hybrid",
     "requires_api_key": true
@@ -214,7 +214,7 @@
     "pypi_version": "0.0.4",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
-    "in_ovos_store": false,
+    "in_ovos_store": true,
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false
@@ -242,7 +242,7 @@
     "pypi_version": "0.0.3",
     "license": "GPL-3.0-or-later",
     "author": "andlo",
-    "in_ovos_store": false,
+    "in_ovos_store": true,
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false
